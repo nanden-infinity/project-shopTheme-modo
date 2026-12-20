@@ -1,0 +1,55 @@
+main {
+  min-height: 100vh;
+  & section {
+    padding: 4rem 16rem;
+    & .container {
+      background-color: var(--green-50);
+      border-radius: 8px;
+      padding: 9.8rem 4.4rem;
+      margin: 0 auto;
+      & h1.headring-title {
+        font-size: 5.4rem;
+        color: var(--white-ligth);
+      }
+      & .description-hero {
+        font-size: 3rem;
+      }
+    }
+  }
+}
+
+form {
+  display: grid;
+  max-width: 600px;
+  gap: 1.4rem;
+  margin-top: 8rem !important;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+input,
+.btn-submit {
+  margin-top: 0.54rem;
+  padding: 10px 2rem;
+}
+.btn-submit {
+  color: #fff;
+  background: var(--green-500);
+  font-family: var(--fontDesctiption) !important;
+  font-weight: 500;
+  margin-top: 2rem;
+  letter-spacing: 1px;
+}
+
+.result {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-top: 4rem;
+}
+.result h2 {
+  grid-row: 1;
+  padding: 1rem;
+  grid-column: 1/-1;
+  background-color: #fb4 !important;
+}
