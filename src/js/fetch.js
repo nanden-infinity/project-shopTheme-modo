@@ -1,7 +1,7 @@
 async function getUsers() {
   try {
     const response = await axios.get(
-      "https://jsonplaceholder.typicode.com/users",
+      'https://jsonplaceholder.typicode.com/users',
     );
 
     if (response.status === 404)
@@ -9,7 +9,7 @@ async function getUsers() {
     const { data } = response;
     getData(data);
   } catch (error) {
-    console.error("Erro:", error.message);
+    console.error('Erro:', error.message);
   }
 }
 

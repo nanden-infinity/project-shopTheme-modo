@@ -5,9 +5,30 @@
   cursor: pointer;
   /* box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1); */
   transition: 0.5s;
+  background-color: rgb(5, 63, 45);
+  color: var(--white);
   border: 0;
   border-radius: 6px;
 }
 /* .sticky .btn {
   display: flex;
 } */
+.btn-comprar {
+  margin-top: 0.5rem;
+  background: #56d;
+  color: #edd;
+  transform: scale(1);
+  border-bottom: 3px solid none;
+  overflow: hidden;
+  transition: 0.3s;
+  &:hover {
+    background: #35d;
+    color: #eef;
+    transform: scale(1.04);
+    transition-duration: 0s;
+    transition: 0s;
+    border-botton: none;
+    border-bottom: none;
+    /* overflow: none; */
+  }
+}

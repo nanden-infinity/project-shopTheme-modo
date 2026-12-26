@@ -6,12 +6,16 @@
   "scripts": {
     "dev": "webpack serve --mode development",
     "build": "webpack --mode production",
-    "watch": "webpack --watch --mode development"
+    "watch": "webpack --watch --mode development",
+    "format": "prettier --write \"src/**/*.{js,css,html}\"",
+    "check": "prettier --check \"src/**/*.{js,css,html}\"",
+    "watchTag": "bun run format && bun run check --w"
   },
   "devDependencies": {
     "@types/bun": "latest",
     "css-loader": "^7.1.5",
     "html-webpack-plugin": "^5.6.8",
+    "prettier": "^3.10.3",
     "style-loader": "^4.0.0",
     "webpack": "^5.114.0",
     "webpack-cli": "^7.3.3",

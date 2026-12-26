@@ -1,7 +1,6 @@
-import "../css/style.css";
-import App from "./app.js";
-import { getData } from "./templets/header.js";
+import '../css/style.css';
+import App from './app.js';
 
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener('DOMContentLoaded', () => {
   App();
 });
